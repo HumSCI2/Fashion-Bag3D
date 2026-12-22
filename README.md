@@ -77,8 +77,8 @@ The textured asset is `outputs/bag3d/bag_001/bag_001_i2tex_shaded.glb`. The inte
 Install Blender with Cycles and CUDA support (the original render workflow used Blender 3.0.1). Put exactly one textured GLB in each `renders/Tote_Bags/<bag_id>/` folder. Use `--blender /path/to/blender` if Blender is not on `PATH`.
 
 ```bash
-python render_mdm.py --root_dir renders/Tote_Bags --camera_azimuth_deg 0 --render_name front_view.jpg
-python render_mdm.py --root_dir renders/Tote_Bags --camera_azimuth_deg 180 --render_name back_view.jpg
+python render_bag.py --root_dir renders/Tote_Bags --camera_azimuth_deg 0 --render_name front_view.jpg
+python render_bag.py --root_dir renders/Tote_Bags --camera_azimuth_deg 180 --render_name back_view.jpg
 ```
 
 For a benchmark cohort, put the reference images and their `labels.json` files in `references/Tote_Bags/<bag_id>/` using the same bag IDs. Install the evaluation packages with `pip install scipy scikit-learn scikit-image pandas openpyxl lpips tqdm`, in addition to PyTorch, torchvision, NumPy, and Pillow. Then run:
@@ -97,7 +97,7 @@ Use multiple matched bags for distribution metrics. The evaluator fetches its In
 | [bag_unified_pipeline.py](bag_unified_pipeline.py) | Batch generation from labeled photos to textured GLBs |
 | [inference_ig2mv_sdxl.py](inference_ig2mv_sdxl.py) | SDXL/MV-Adapter view synthesis helpers |
 | [trellis/](trellis/) and [mvadapter/](mvadapter/) | Runtime code used by the pipeline |
-| [render_mdm.py](render_mdm.py) and [blender_script/](blender_script/) | Evaluation image rendering |
+| [render_bag.py](render_bag.py) and [blender_script/](blender_script/) | Evaluation image rendering |
 | [evaluation/](evaluation/) and [eval_compare.py](eval_compare.py) | Image metrics and workbook comparison |
 | [dataset_toolkits/](dataset_toolkits/) | Supporting dataset utilities; not a BagView downloader |
 | [vendor/](vendor/) | Upstream setup files and license texts |
@@ -107,8 +107,8 @@ Use multiple matched bags for distribution metrics. The evaluator fetches its In
 BagView contains multi-view retail photographs and structured metadata, not ground-truth meshes. Only five Tote_Bags examples are included here. The full dataset is available by application for **research only**.
 
 1. Complete and sign the [BagView Research Use Agreement](BAGVIEW_AGREEMENT.md).
-2. Email the signed agreement to [calvin.wong@polyu.edu.hk](mailto:calvin.wong@polyu.edu.hk) with subject `BagView dataset access request`. Include your name, affiliation, institutional email and a short description of the research project.
-3. After approval, the authors will email an authorized download link. Do not share the link or redistribute the dataset. Do not post signed forms or personal information in GitHub issues.
+2. Contact us for instructions on submitting the signed agreement privately. Include your name, affiliation, institutional email and a short description of the research project in your application.
+3. After approval, you will receive an authorized download link. Do not share the link or redistribute the dataset. Do not post signed forms or personal information in GitHub issues.
 
 ## Licenses
 

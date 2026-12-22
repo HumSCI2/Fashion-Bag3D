@@ -1,6 +1,6 @@
 # BagView Research Use Agreement
 
-Complete this form and email a signed copy to calvin.wong@polyu.edu.hk with the subject **BagView dataset access request**. A signed application does not itself grant access.
+Complete and sign this form. Contact us for instructions on submitting it privately. A signed application does not itself grant access.
 
 **Applicant name:** __________________________________________
 
